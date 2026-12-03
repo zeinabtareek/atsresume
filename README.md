@@ -1,4 +1,4 @@
-# ATS Resume Builder
+# ATS Resume Studio
 
 **Edit a résumé, see the layout update as you type, and save a clean A4 PDF.**
 
